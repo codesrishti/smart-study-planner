@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        coolBlue: { 50: '#eff6ff', 100: '#dbeafe', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb' },
+                        coolTeal: { 50: '#f0fdfa', 100: '#ccfbf1', 400: '#2dd4bf', 500: '#14b8a6', 600: '#0d9488' }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 min-h-screen text-slate-800 dark:text-slate-100 p-4 md:p-6 lg:p-8 transition-colors duration-300">
+
+    <div class="max-w-7xl mx-auto" id="app">
+        <!-- Header Root -->
+        <app-header></app-header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Left Side -->
+            <div class="lg:col-span-8 flex flex-col gap-8">
+                <app-timer></app-timer>
+                <app-task-manager class="flex-grow flex flex-col"></app-task-manager>
+            </div>
+
+            <!-- Right Side -->
+            <div class="lg:col-span-4 flex flex-col gap-8">
+                <app-progress></app-progress>
+                <app-calendar class="flex-grow flex flex-col"></app-calendar>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="js/store.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/utils.js"></script>
+    
+    <!-- Web Components -->
+    <script src="components/HeaderComponent.js"></script>
+    <script src="components/TimerComponent.js"></script>
+    <script src="components/TaskManagerComponent.js"></script>
+    <script src="components/ProgressComponent.js"></script>
+    <script src="components/CalendarComponent.js"></script>
+    
+    <!-- Main Initializer -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

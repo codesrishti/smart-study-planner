@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+.dark ::-webkit-scrollbar-thumb { background: #475569; }
+
+body { font-family: 'Inter', sans-serif; }
+
+.app-card {
+    background: #ffffff;
+    border-radius: 28px;
+    box-shadow: 0 10px 40px -10px rgba(59, 130, 246, 0.08); /* Soft blue shadow */
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+}
+.dark .app-card {
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.3);
+}
+
+.task-item {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.task-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -6px rgba(59, 130, 246, 0.12);
+}
+
+.dragging {
+    opacity: 0.5;
+    border: 2px dashed #3b82f6;
+}
+.drag-over {
+    border-top: 2px solid #14b8a6;
+}
+
+/* Smooth gradient text */
+.text-gradient {
+    background: linear-gradient(135deg, #3b82f6 0%, #14b8a6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
